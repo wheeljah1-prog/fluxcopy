@@ -56,7 +56,8 @@ add_filter('rank_math/json_ld', function ($data, $jsonld) {
 
     // A download page is not an article: drop Rank Math's Article node.
     foreach ($data as $key => $node) {
-        if (is_array($node) && isset($node['@id']) && substr($node['@id'], -12) === '#richSnippet') {
+        if (is_array($node) && ((isset($node['@id']) && substr($node['@id'], -12) === '#richSnippet')
+                || (isset($node['@type']) && $node['@type'] === 'Article'))) {
             unset($data[$key]);
         }
     }
@@ -111,7 +112,7 @@ add_filter('rank_math/json_ld', function ($data, $jsonld) {
         'mainEntity' => $questions,
     );
     return $data;
-}, 99, 2);
+}, 9999, 2);
 
 add_filter('rank_math/frontend/title', function ($title) {
     return fluxcopy_seo_is_page() ? fluxcopy_seo_title() : $title;
