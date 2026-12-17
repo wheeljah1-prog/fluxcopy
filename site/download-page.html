@@ -17,7 +17,7 @@
 <div class="fc" id="fc-ko" lang="ko">
 <div class="fc-hero">
 <h2>FluxCopy — 대용량 파일도 끊기면 이어서, 복사 후 검증까지 해 주는 무료 복사 프로그램</h2>
-<p>윈도우 기본 복사보다 빠르게, 끊겨도 멈춘 곳부터 이어서, USB·외장 하드에는 제대로 복사됐는지 확인까지 해 줍니다. 탐색기에서 Ctrl+C 한 뒤 오른쪽 클릭 한 번이면 됩니다.</p>
+<p>FluxCopy는 Windows 10·11용 무료 오픈소스 파일 복사 프로그램입니다. 복사가 끊겨도 멈춘 곳부터 이어서 하고, USB·외장 하드에는 파일을 다시 읽어 제대로 복사됐는지 확인합니다. 탐색기에서 Ctrl+C 한 뒤 오른쪽 클릭 한 번이면 됩니다.</p>
 <p><a class="fc-btn" href="https://github.com/wheeljah1-prog/fluxcopy/releases/latest/download/FluxCopy_0.1.0_x64-setup.exe">무료 다운로드</a></p>
 <p class="fc-meta">Windows 10·11 (64비트) · 버전 0.1.0 · 2.3 MB<br>관리자 권한 없이 설치 · 프로그램 안 광고 없음 · 오픈소스(GPL-3.0) · <a href="https://github.com/wheeljah1-prog/fluxcopy/releases">이전 버전과 소스 코드 (GitHub)</a></p>
 </div>
@@ -70,6 +70,8 @@
 <h3>자주 묻는 질문</h3>
 <ul>
 <li><strong>무료인가요?</strong> 네, 무료입니다.</li>
+<li><strong>Windows 기본 복사보다 빠른가요?</strong> 큰 파일 하나는 비슷하거나 조금 느립니다. 8 GB 파일을 같은 NVMe SSD 안에서 복사했을 때 Windows 3.4초, FluxCopy 4.8초였습니다(3회 중간값). 디스크 속도가 한계이기 때문입니다. 대신 끊겨도 이어지고, 복사 후 검증합니다.</li>
+<li><strong>안전한가요?</strong> 소스 코드가 모두 공개돼 있고, VirusTotal에서 보안 프로그램 69개 중 66개가 문제 없다고 판정했습니다. 인터넷에 접속하지 않고 사용 정보도 모으지 않습니다.</li>
 <li><strong>오른쪽 클릭 메뉴가 안 보여요.</strong> Windows 11은 「더 많은 옵션 표시」 안에 있습니다. Shift를 누른 채 오른쪽 클릭하세요.</li>
 <li><strong>잘라내기(이동)도 되나요?</strong> 아직은 복사만 합니다. Ctrl+X로 고른 파일도 복사하고 원본은 그대로 둡니다.</li>
 <li><strong>복사 중에 꺼지면요?</strong> 같은 원본과 대상으로 다시 복사하면 멈춘 곳부터 이어서 합니다.</li>
@@ -92,7 +94,7 @@
 <div class="fc" id="fc-en" lang="en" hidden>
 <div class="fc-hero">
 <h2>FluxCopy — a free copy tool that resumes large files after interruptions and verifies every copy</h2>
-<p>Copies faster than Windows' built-in copy, resumes after an interruption, and checks that files really landed on USB sticks and external drives. Press Ctrl+C in File Explorer, then one right-click.</p>
+<p>FluxCopy is a free, open-source file copy tool for Windows 10 and 11. If a copy is interrupted it picks up where it stopped, and on USB sticks and external drives it reads the files back to check they arrived intact. Press Ctrl+C in File Explorer, then one right-click.</p>
 <p><a class="fc-btn" href="https://github.com/wheeljah1-prog/fluxcopy/releases/latest/download/FluxCopy_0.1.0_x64-setup.exe">Free download</a></p>
 <p class="fc-meta">Windows 10 and 11 (64-bit) · version 0.1.0 · 2.3 MB<br>No admin rights needed · no ads in the app · open source (GPL-3.0) · <a href="https://github.com/wheeljah1-prog/fluxcopy/releases">Older versions and source code (GitHub)</a></p>
 </div>
@@ -145,6 +147,8 @@
 <h3>FAQ</h3>
 <ul>
 <li><strong>Is it free?</strong> Yes.</li>
+<li><strong>Is it faster than Windows' built-in copy?</strong> For one large file it's about the same or a little slower. Copying an 8 GB file within the same NVMe SSD took 3.4 s with Windows and 4.8 s with FluxCopy (median of 3 runs), because the disk itself is the limit. What you get instead is resume after interruptions and verification after copying.</li>
+<li><strong>Is it safe?</strong> All the source code is public, and on VirusTotal 66 of 69 security engines found no problems. FluxCopy never connects to the internet and collects no usage data.</li>
 <li><strong>I can't see the right-click items.</strong> On Windows 11 they're under "Show more options". Hold Shift while right-clicking.</li>
 <li><strong>Can it move (cut) files?</strong> Not yet; it only copies. Files picked with Ctrl+X are copied and the originals are left in place.</li>
 <li><strong>What if the PC shuts down mid-copy?</strong> Copy the same source to the same destination again and it continues where it stopped.</li>
