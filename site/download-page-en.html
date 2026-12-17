@@ -1,0 +1,90 @@
+<!-- wp:html -->
+<style>
+.fc{max-width:760px;margin:0 auto;line-height:1.7}
+.fc-lang{text-align:right;font-size:.9em}
+.fc-hero{text-align:center;padding:24px 0 8px}
+.fc-hero h2{margin:0 0 8px}
+.fc-btn{display:inline-block;background:#2563eb;color:#fff!important;padding:14px 28px;border-radius:10px;font-size:1.15em;font-weight:700;text-decoration:none!important}
+.fc-btn:hover{background:#1d4ed8}
+.fc-meta{color:#666;font-size:.9em;margin-top:8px}
+.fc table{width:100%;border-collapse:collapse}
+.fc td,.fc th{border:1px solid #ddd;padding:6px 10px;text-align:left}
+.fc code{word-break:break-all}
+</style>
+<div class="fc" lang="en">
+<p class="fc-lang"><a href="https://dopaminews.com/fluxcopy/" lang="ko">한국어</a> · <strong>English</strong></p>
+<div class="fc-hero">
+<h2>FluxCopy — fast, verified file copying that picks up where it left off</h2>
+<p>Copies faster than Windows' built-in copy, resumes after an interruption, and checks that files really landed on USB sticks and external drives. Press Ctrl+C in File Explorer, then one right-click.</p>
+<p><a class="fc-btn" href="https://github.com/wheeljah1-prog/fluxcopy/releases/latest/download/FluxCopy_0.1.0_x64-setup.exe">Free download</a></p>
+<p class="fc-meta">Windows 10 and 11 (64-bit) · version 0.1.0 · 2.3 MB<br>No admin rights needed · no ads in the app · open source (GPL-3.0) · <a href="https://github.com/wheeljah1-prog/fluxcopy/releases">Older versions and source code (GitHub)</a></p>
+</div>
+
+<h3>What makes it different</h3>
+<ul>
+<li><strong>Fast</strong>: detects the drive type (SSD, hard disk, USB, network) and tunes how many files it copies at once. It copied 20,000 small files plus a 1 GB file in 4.2 seconds (developer PC, SSD to SSD).</li>
+<li><strong>Resumes</strong>: if you cancel or the PC shuts down, starting again skips finished files and continues large files from where they stopped.</li>
+<li><strong>Verifies</strong>: when copying to USB, external or network drives, it reads the files back from the drive itself and compares them with the originals.</li>
+<li><strong>One right-click</strong>: press Ctrl+C, then choose "Paste with FluxCopy" on a folder.</li>
+<li><strong>Prevents mistakes</strong>: refuses to paste into the folder a file came from or to copy two files onto the same name, and keeps the original file if an overwrite fails.</li>
+<li><strong>English and Korean</strong>: starts in the language you pick during setup; you can switch any time in the app.</li>
+</ul>
+
+<h3>How to install</h3>
+<ol>
+<li>Click <strong>Free download</strong>. If your browser says the file "isn't commonly downloaded", open the downloads list and choose … → "Keep". This appears because the program is new.</li>
+<li>Run <strong>FluxCopy_0.1.0_x64-setup.exe</strong> and choose a language (English or Korean).</li>
+<li>If a blue "Windows protected your PC" window appears, click <strong>"More info" → "Run anyway"</strong>. It shows because this free program from an independent developer isn't signed with a paid certificate yet. You can check that the file hasn't been altered under "Check the file is safe" below.</li>
+<li>When setup finishes, open <strong>FluxCopy</strong> from the Start menu.</li>
+</ol>
+
+<h3>How to use it</h3>
+<ul>
+<li><strong>Easiest</strong>: select files in File Explorer and press Ctrl+C → right-click the destination folder (or empty space inside it) → "Paste with FluxCopy". Copying starts right away.</li>
+<li><strong>Pick the destination</strong>: right-click files or folders → "Copy with FluxCopy…" → choose a folder.</li>
+<li><strong>Gather files from several places</strong>: drag them into the FluxCopy window, choose a destination, then click "Start copy".</li>
+<li>On Windows 11 the items are under "Show more options". <strong>Hold Shift while right-clicking</strong> to see them straight away.</li>
+<li>Press F1 in the app to search the help.</li>
+</ul>
+
+<h3>Check the file is safe</h3>
+<ul>
+<li>SHA-256 of the installer: <code>3ABA0EE294B3C6AF206C067E71BF4911DF0FE3E25554695A1F5D4DEE2F2FDF0E</code></li>
+<li>To check: open PowerShell in your downloads folder, run <code>Get-FileHash .\FluxCopy_0.1.0_x64-setup.exe</code> and compare the value.</li>
+<li>Virus scan: <a href="https://www.virustotal.com/gui/file/3aba0ee294b3c6af206c067e71bf4911df0fe3e25554695a1f5d4dee2f2fdf0e">see the VirusTotal report</a> — 66 of 69 security products found nothing, including Microsoft Defender, Kaspersky, ESET, Bitdefender, Norton and Malwarebytes. The other 3 flag new, unsigned programs based on a guess.</li>
+<li>Full source code: <a href="https://github.com/wheeljah1-prog/fluxcopy">github.com/wheeljah1-prog/fluxcopy</a></li>
+<li>FluxCopy never connects to the internet and collects no usage data.</li>
+</ul>
+
+<h3>System requirements</h3>
+<table>
+<tr><th>Item</th><th>Requirement</th></tr>
+<tr><td>Operating system</td><td>Windows 10 or 11, 64-bit (x64)</td></tr>
+<tr><td>Disk space</td><td>About 11 MB</td></tr>
+<tr><td>Admin rights</td><td>Not needed (installs to your user folder)</td></tr>
+<tr><td>Component</td><td>Microsoft Edge WebView2 (usually already installed; installed automatically if missing)</td></tr>
+</table>
+
+<h3>FAQ</h3>
+<ul>
+<li><strong>Is it free?</strong> Yes.</li>
+<li><strong>I can't see the right-click items.</strong> On Windows 11 they're under "Show more options". Hold Shift while right-clicking.</li>
+<li><strong>Can it move (cut) files?</strong> Not yet; it only copies. Files picked with Ctrl+X are copied and the originals are left in place.</li>
+<li><strong>What if the PC shuts down mid-copy?</strong> Copy the same source to the same destination again and it continues where it stopped.</li>
+<li><strong>How do I uninstall it?</strong> Settings → Apps → Installed apps → FluxCopy → Uninstall. The right-click items are removed too.</li>
+<li><strong>How do I update?</strong> Download the new installer from this page and run it; it installs over the old version.</li>
+</ul>
+
+<h3>Changelog</h3>
+<table>
+<tr><th>Version</th><th>Date</th><th>Changes</th></tr>
+<tr><td>0.1.0</td><td>2026-12-17</td><td>First release: fast copy, resume, verification, right-click menu, English and Korean</td></tr>
+</table>
+
+<h3>Contact and license</h3>
+<ul>
+<li>Bug reports and ideas: <a href="https://github.com/wheeljah1-prog/fluxcopy/issues">GitHub Issues</a></li>
+<li>License: GPL-3.0 (free to use, change and share)</li>
+</ul>
+</div>
+<!-- /wp:html -->
